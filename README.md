@@ -1,10 +1,16 @@
 <div align="center">
 
   <a href="https://linkedin.com/in/royakais">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:3B82F6,100:8B5CF6&height=210&section=header&text=Roya%20Kais&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Full-Stack%2C%20Data%20%26%20Machine%20Learning&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Roya Kais Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:3B82F6,100:8B5CF6&height=220&section=header&text=Roya%20Kais&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20Full-Stack%2C%20Data%20%26%20Machine%20Learning&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Roya Kais Banner" />
   </a>
 
   <br />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Final-Year+CS+Student+%40+USEK;Building+full-stack+apps+%26+ML+models;Turning+raw+data+into+live+products;Open+to+Junior+SWE+%26+Data+Roles" alt="Typing SVG" />
+  </a>
+
+  <br /><br />
 
   <a href="https://linkedin.com/in/royakais">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -13,22 +19,42 @@
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
   </a>
   <a href="https://royakais-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Open_to-Junior_SWE_%26_Data_Roles-10B981?style=for-the-badge" alt="Open to work" />
+    <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-
-  <br /><br />
-
-  <p>
-    Final-year Computer Science student at <strong>Holy Spirit University of Kaslik (USEK)</strong>, graduating December 2026.<br />
-    I build things that actually run: relational databases, typed full-stack web apps, and ML models taken from raw data to live products.<br />
-    <em>Currently building <strong>HomeFit</strong> (FYP) and diving deeper into Java, the JVM, and DSA.</em>
-  </p>
+  <img src="https://img.shields.io/badge/Open_to-Junior_SWE_%26_Data_Roles-F59E0B?style=for-the-badge" alt="Open to work" />
 
 </div>
 
----
+<br />
 
-### `01` Selected Work
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:8B5CF6&height=2&section=header" width="100%" />
+
+### `01` · About Me
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+I'm a final-year **Computer Science** student at **Holy Spirit University of Kaslik (USEK)**, graduating December 2026. I like building things that actually run — relational databases, typed full-stack web apps, and ML models taken from raw data all the way to a live product.
+
+- 🎓 Final-year CS student, USEK — Dec 2026
+- 💪 Currently building **HomeFit**, my final-year project
+- 📈 Deepening my **Java**, JVM, and DSA fundamentals
+- 🌱 Exploring data visualization and applied ML
+- 💬 Ask me about **Python, full-stack web dev, or SQL databases**
+
+</td>
+<td width="40%" valign="top" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=royakais&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&text_color=C9D1D9" width="100%" alt="GitHub Stats" />
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:8B5CF6&height=2&section=header" width="100%" />
+
+### `02` · Selected Work
 
 <table>
   <tr>
@@ -69,9 +95,9 @@
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:8B5CF6&height=2&section=header" width="100%" />
 
-### `02` Tech Stack
+### `03` · Tech Stack
 
 <div align="center">
 
@@ -89,9 +115,19 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:8B5CF6&height=2&section=header" width="100%" />
+
+### `04` · GitHub Activity
 
 <div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=royakais&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=F59E0B&currStreakLabel=8B5CF6" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=royakais&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="Top Languages" width="48%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0F172A&height=120&section=footer" width="100%" />
   <sub>
     Open to <strong>junior software engineering</strong> and <strong>data roles</strong> (Lebanon & Remote).<br />
     Let's connect on <a href="https://linkedin.com/in/royakais">LinkedIn</a> or drop an email at <a href="mailto:royakais@yahoo.com">royakais@yahoo.com</a>.
